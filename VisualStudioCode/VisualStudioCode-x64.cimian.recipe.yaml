@@ -13,6 +13,11 @@ Process:
 
   - Processor: EndOfCheckPhase
 
+  - Processor: com.github.autopkg.cimian.SharedProcessors/AuthenticodeSignerVerifier
+    Arguments:
+      input_path: "%pathname%"
+      expected_organization: Microsoft Corporation
+
   - Processor: CimianInfoCreator
     Arguments:
       pkg_path: "%pathname%"
