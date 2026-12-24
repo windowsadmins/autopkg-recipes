@@ -1,0 +1,6 @@
+Description: Holds the processors that recipes in this repo share. Not a recipe to run.
+Identifier: com.github.autopkg.cimian.SharedProcessors
+Input:
+  NAME: SharedProcessors
+MinimumVersion: "2.7.0"
+Process: []

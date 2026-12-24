@@ -29,6 +29,10 @@ Chrome/
 * Universal packages (one installer for both architectures) have no arch suffix.
 * Architecture-specific recipes are explicitly suffixed `-x64` or `-arm64`.
 
+## Signature checks
+
+Recipes that use `SharedProcessors/AuthenticodeSignerVerifier` refuse a download unless its Authenticode signature is valid and the signing certificate's organization is the `expected_organization` in the recipe. They need Windows, and an AutoPkg override made before the check was added needs its trust info updated.
+
 ## Catalogs
 
 All recipes import to the `Development` and `Testing` catalogs by default.
